@@ -8,7 +8,6 @@
  **Website:** [revpipelab.xyz](https://revpipelab.xyz)  
  **Direct Contact:** [it@revpipelab.xyz](mailto:it@revpipelab.xyz)  
  **LinkedIn:** [Idowu Tobi](https://linkedin.com) · [Idowu Oluwatobi Damilola](https://www.linkedin.com/in/idowu-oluwatobi-damilola-a67199264)  
-**Twitter:** [@iT_uxConcept](https://twitter.com/iT_uxConcept)
 
 ---
 
